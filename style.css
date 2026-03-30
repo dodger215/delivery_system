@@ -1,0 +1,61 @@
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;     /* Firefox */
+}
+
+/* Safe areas */
+.pb-safe {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Map Mockup Background */
+.bg-map-pattern {
+    background-color: #f9fafb;
+    background-image: 
+        linear-gradient(45deg, #e5e7eb 25%, transparent 25%, transparent 75%, #e5e7eb 75%, #e5e7eb),
+        linear-gradient(45deg, #e5e7eb 25%, transparent 25%, transparent 75%, #e5e7eb 75%, #e5e7eb);
+    background-position: 0 0, 20px 20px;
+    background-size: 40px 40px;
+}
+
+/* Animation Utilities */
+.map-marker-pulse {
+    animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+    0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.4); }
+    70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(0, 0, 0, 0); }
+    100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0); }
+}
+
+/* Form Overrides */
+input:focus, textarea:focus {
+    outline: none !important;
+    border-color: #000 !important;
+    box-shadow: 0 1px 0 0 #000 !important;
+}
+
+/* Interactive States */
+.bottom-sheet-active {
+    transform: translateY(0) !important;
+}
+
+.alert-active {
+    transform: translateY(0) !important;
+}
+
+.overlay-active {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+/* Touch targets */
+button {
+    touch-action: manipulation;
+}
